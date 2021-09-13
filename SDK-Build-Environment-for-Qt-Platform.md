@@ -20,7 +20,7 @@ These instructions build the Core util libraries for the Magic Lantern Studio to
 
   * Qt Project: _"$MLE_HOME/Core/util/qt/mlutil/mlutil.pro"_
 
-Import the above Qt project by selecting **"File->Open File or Project..."**. This will bring up a directory dialog where you can navigate to the mlutil.pro project.
+Import the above Qt project by selecting **"File->Open File or Project..."**. This will bring up a directory dialog where you can navigate to the _mlutil.pro_ project.
 
 In the Eclipse *ProjectExplorer*, right-click on the **libmlutil** project and select **"Build Project"** from the pop-up menu.
 
