@@ -33,7 +33,7 @@ In the Qt Creator *Configure Project* page, choose the **Desktop Qt 5.15.2 clang
 
 Build the project, using the **"Build->Build All Project"** pull-down menu. This will create a _build-mlutil-Desktop_Qt_5_15_2_clang_64bit-Debug_ directory in _"$MLE_HOME/Core/util/qt"_ containing the build artifacts.
 
-To install the library, change your working directory to  _build-mlutil-Desktop_Qt_5_15_2_clang_64bit-Debug_ and type **make install**.
+To install the library, change your working directory to  _build-mlutil-Desktop_Qt_5_15_2_clang_64bit-Debug_ and type **"make install"**.
   
 The library components that are built include 
 
