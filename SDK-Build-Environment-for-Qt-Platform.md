@@ -9,6 +9,7 @@ This page discusses how to build the Magic Lantern SDK for multiple platforms us
   * Build SDK Source Code
     * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
     * [Build the Core math Libraries](#build-the-core-math-libraries)
+    * [Build the Digital Workprint Libraries](#build-the-digital-workprint-libraries)
 
 # Dependencies
 
@@ -75,22 +76,23 @@ where MLE_ROOT is currently _/opt/MagicLantern_.
 
 These instructions build the Digital Workprint libraries for the Magic Lantern Studio tools and Rehearsal Player using the Qt Creator IDE.
 
-  * Qt Creator: _"$MLE_HOME/DigitalWorkprint/lib/linux/.project"_
+  * Qt Project: _"$MLE_HOME/DigitalWorkprint/lib/qt/DWP/DWP.pro"_
 
-Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libDWP* project.
+Import the above Qt project by selecting **"File->Open File or Project..."**. This will bring up a directory dialog where you can navigate to the _DWP.pro_ project.
 
-In the Eclipse *ProjectExplorer*, right-click on the **libDWP** project and select **"Build Project"** from the pop-up menu.
+In the Qt Creator *Configure Project* page, choose the **Desktop Qt 5.15.2 clang 64bit** kit and select **"Configure Project"** button.
 
-> Note: Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/DigitalWorkprint/lib/linux"*) and then run **"make distclean"**).
+Build the project, using the **"Build->Build All Project"** pull-down menu. This will create a _build-DWP-Desktop_Qt_5_15_2_clang_64bit-Debug_ directory in _"$MLE_HOME/DigitalWorkprint/lib/qt"_ containing the build artifacts.
 
-To install the library, right-click on the **libDWP** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+To install the library, change your working directory to  _build-DWP-Desktop_Qt_5_15_2_clang_64bit-Debug_ and type **"make install"**.
 
 The library components that are built for the Magic Lantern SDK (OpenGL Target Platform) include 
 
-Library | Directory Location | Component 
-------- | ------------------ | ---------
-_**libDWP.a**_ | _"$MLE_ROOT/lib/"_ | Magic Lantern SDK (Debug) 
-_**libDWP.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+Library | Directory Location | Component | Platform
+------- | ------------------ | --------- | --------
+_**libDWP.a**_ | _"$MLE_ROOT/lib/"_ | Magic Lantern SDK (Debug) | Linux
+_**libDWP.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Linux
+_**libDWP.dylib**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Mac OS
   
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
