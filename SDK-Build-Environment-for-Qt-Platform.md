@@ -70,3 +70,34 @@ _**libmlmath.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Linux
 _**libmlmath.dylib**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Mac OS
   
 where MLE_ROOT is currently _/opt/MagicLantern_.
+
+## **Build the Digital Workprint Libraries**
+
+These instructions build the Digital Workprint libraries for the Magic Lantern Studio tools and Rehearsal Player using the Qt Creator IDE.
+
+  * Qt Creator: _"$MLE_HOME/DigitalWorkprint/lib/linux/.project"_
+
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libDWP* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **libDWP** project and select **"Build Project"** from the pop-up menu.
+
+> Note: Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/DigitalWorkprint/lib/linux"*) and then run **"make distclean"**).
+
+To install the library, right-click on the **libDWP** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+
+The library components that are built for the Magic Lantern SDK (OpenGL Target Platform) include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**libDWP.a**_ | _"$MLE_ROOT/lib/"_ | Magic Lantern SDK (Debug) 
+_**libDWP.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+  
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+The executable components that are built for the Magic Lantern SDK include 
+
+Executable | Directory Location | Component 
+---------- | ------------------ | ---------
+DWPChecker.exe | _"$MLE_ROOT/bin"_ | DWP Validation tool, Magic Lantern Studio (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
