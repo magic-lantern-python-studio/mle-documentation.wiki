@@ -5,6 +5,7 @@ This page discusses how to build the Magic Lantern SDK for multiple platforms us
 * [Dependencies](#dependencies)
 * [Details](#details)
   * Setup Build Environment
+    * [Retrieve the Source](#retrieve-the-source)
   * Build SDK Source Code
     * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
 
@@ -13,6 +14,12 @@ This page discusses how to build the Magic Lantern SDK for multiple platforms us
 TBD
 
 # Details
+
+## Retrieve the Source
+
+````
+git clone git@github.com:magic-lantern-studio/mle-core-util.git
+````
 
 ## **Build the Core _util_ Library for Tools**
 
