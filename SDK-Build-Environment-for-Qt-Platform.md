@@ -31,13 +31,16 @@ Import the above Qt project by selecting **"File->Open File or Project..."**. Th
 
 In the Qt Creator *Configure Project* page, choose the **Desktop Qt 5.15.2 clang 64bit** kit and select **"Configure Project"** button.
 
-To install the library, right-click on the **libmlutil** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+Build the project, using the **"Build->Build All Project"** pull-down menu. This will create a _build-mlutil-Desktop_Qt_5_15_2_clang_64bit-Debug_ directory in _"$MLE_HOME/Core/util/qt"_ containing the build artifacts.
+
+To install the library, change your working directory to  _build-mlutil-Desktop_Qt_5_15_2_clang_64bit-Debug_ and type **make install**.
   
 The library components that are built include 
 
-Library | Directory Location | Component 
-------- | ------------------ | ---------
-_**libmlutil.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug)
-_**libmlutil.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+Library | Directory Location | Component | Platform
+------- | ------------------ | --------- | --------
+_**libmlutil.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Linux
+_**libmlutil.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Linux
+_**libmlutil.dylib**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Mac OS
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
