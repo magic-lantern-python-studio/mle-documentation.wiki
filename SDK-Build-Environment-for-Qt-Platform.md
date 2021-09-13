@@ -10,6 +10,7 @@ This page discusses how to build the Magic Lantern SDK for multiple platforms us
     * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
     * [Build the Core math Libraries](#build-the-core-math-libraries)
     * [Build the Digital Workprint Libraries](#build-the-digital-workprint-libraries)
+    * [Build the Digital Playprint Libraries](#build-the-digital-playprint-libraries)
 
 # Dependencies
 
@@ -22,6 +23,7 @@ TBD
 ````
 git clone git@github.com:magic-lantern-studio/mle-core-util.git
 git clone git@github.com:magic-lantern-studio/mle-core-math.git
+git clone git@github.com:magic-lantern-studio/mle-core-dwp.git
 ````
 
 ## **Build the Core _util_ Library for Tools**
@@ -101,5 +103,29 @@ The executable components that are built for the Magic Lantern SDK include
 Executable | Directory Location | Component 
 ---------- | ------------------ | ---------
 DWPChecker.exe | _"$MLE_ROOT/bin"_ | DWP Validation tool, Magic Lantern Studio (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+### **Build the Digital Playprint Libraries**
+
+These instructions build the Digital Playprint libraries for the Magic Lantern Studio tools using the Qt Creator IDE.
+
+  * Qt Project: _"$MLE_HOME/DigitalPlayprint/lib/qt/DPP.pro"_
+ 
+Import the above Qt project by selecting **"File->Open File or Project..."**. This will bring up a directory dialog where you can navigate to the _DPP.pro_ project.
+
+In the Qt Creator *Configure Project* page, choose the **Desktop Qt 5.15.2 clang 64bit** kit and select **"Configure Project"** button.
+
+Build the project, using the **"Build->Build All Project"** pull-down menu. This will create a _build-DPP-Desktop_Qt_5_15_2_clang_64bit-Debug_ directory in _"$MLE_HOME/DigitalPlayprint/lib/qt"_ containing the build artifacts.
+
+To install the library, change your working directory to  _build-DPP-Desktop_Qt_5_15_2_clang_64bit-Debug_ and type **"make install"**.
+
+The library components that are built for the Magic Lantern Studio include 
+
+Library | Directory Location | Component | Platform
+------- | ------------------ | --------- | --------
+_**libDPP.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Linux
+_**libDPP.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Linux
+_**libDPP.dylib**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Mac OS
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
