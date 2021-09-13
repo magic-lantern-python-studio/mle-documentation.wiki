@@ -6,7 +6,7 @@ This page discusses how to build the Magic Lantern SDK for multiple platforms us
 * [Details](#details)
   * Setup Build Environment
   * Build SDK Source Code
-    * [Build the Core util Library for Tools(#build-the-core-util-library-for-tools)
+    * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
 
 # Dependencies
 
