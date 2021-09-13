@@ -1,0 +1,1 @@
+This page discusses how to build the Magic Lantern SDK for multiple platforms using the Qt and Open Inventor technologies.
