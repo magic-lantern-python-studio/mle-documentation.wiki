@@ -185,11 +185,11 @@ These instructions explain how to build the Digital Playprint library employed b
 
 Import the above Qt projects by selecting **"File->Open File or Project..."**. This will bring up a directory dialog where you can navigate to the _.pro_ projects.
 
-In the Qt Creator *Configure Project* page, choose the **Desktop Qt 5.15.2 clang 64bit** kit and select **"Configure Project"** button.
+For each project, use the Qt Creator *Configure Project* page to choose the **Desktop Qt 5.15.2 clang 64bit** kit. Select the **"Configure Project"** button to initialize the configuration.
 
-Build the project, using the **"Build->Build All Project"** pull-down menu. This will create a _build-DPPGen-Desktop_Qt_5_15_2_clang_64bit-Debug_ directory in _"$MLE_HOME/DigitalPlayprint/master/qt"_ containing the build artifacts.
+Build the project, using the **"Build->Build All Project"** pull-down menu. This will create a _build-xxx-Desktop_Qt_5_15_2_clang_64bit-Debug_ directory in _"$MLE_HOME/DigitalPlayprint/master/qt"_ containing the build artifacts. Note that "xxx" in _build-xxx-Desktop_Qt_5_15_2_clang_64bit-Debug_ is the name of the mastering component.
 
-To install the library, change your working directory to  _build-DPPGen-Desktop_Qt_5_15_2_clang_64bit-Debug_ and type **"make install"**.
+To install the library, change your working directory to  _build-xxx-Desktop_Qt_5_15_2_clang_64bit-Debug_ and type **"make install"**.
 
 The library components that are built include 
 
