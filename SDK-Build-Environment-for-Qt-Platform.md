@@ -27,6 +27,7 @@ git clone git@github.com:magic-lantern-studio/mle-core-math.git
 git clone git@github.com:magic-lantern-studio/mle-core-dwp.git
 git clone git@github.com:magic-lantern-studio/mle-core-dpp.git
 ````
+* * *
 
 ## **Build the Core _util_ Library for Tools**
 
@@ -52,6 +53,8 @@ _**libmlutil.dylib**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Mac OS
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
+* * *
+
 ## **Build the Core _math_ Libraries**
 
 These instructions build the Core math libraries for the Magic Lantern Studio tools, the Magic Lantern SDK for the OpenGL target, and the Magic Lantern Rehearsal Player. The Qt Creator IDE development tool is used.
@@ -75,6 +78,8 @@ _**libmlmath.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Linux
 _**libmlmath.dylib**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Mac OS
   
 where MLE_ROOT is currently _/opt/MagicLantern_.
+
+* * *
 
 ## **Build the Digital Workprint Libraries**
 
@@ -108,6 +113,8 @@ DWPChecker.exe | _"$MLE_ROOT/bin"_ | DWP Validation tool, Magic Lantern Studio (
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
+* * *
+
 ### **Build the Digital Playprint Libraries**
 
 These instructions build the Digital Playprint libraries for the Magic Lantern Studio tools using the Qt Creator IDE.
@@ -131,6 +138,8 @@ _**libDPP.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Linux
 _**libDPP.dylib**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Mac OS
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
+
+* * *
 
 ### **Build the Digital Playprint Runtime Library for Tools**
 
