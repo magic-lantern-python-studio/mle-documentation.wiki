@@ -129,3 +129,24 @@ _**libDPP.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Linux
 _**libDPP.dylib**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Mac OS
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
+
+### **Build the Digital Playprint Runtime Library for Tools**
+
+These instructions explain how to build the Digital Playprint runtime component employed by the Magic Lantern Studio mastering tools using the Qt Creator IDE.
+
+  * Qt Project: _"$MLE_HOME/DigitalPlayprint/runtime/qt/.project"_
+ 
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libplayprint* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **libplayprint** project and select **"Build Project"** from the pop-up menu.
+
+To install the library, right-click on the **libplayprint** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+
+The library components that are built for the Magic Lantern Studio include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**libplayprint.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+_**libplayprint.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug)
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
