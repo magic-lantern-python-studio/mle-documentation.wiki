@@ -12,6 +12,7 @@ This page discusses how to build the Magic Lantern SDK for multiple platforms us
     * [Build the Digital Workprint Libraries](#build-the-digital-workprint-libraries)
     * [Build the Digital Playprint Libraries](#build-the-digital-playprint-libraries)
     * [Build the Digital Playprint Runtime Library for Tools](#build-the-digital-playprint-runtime-library-for-tools)
+    * [Build the Mastering Library and Tools](#build-the-mastering-library-and-tools)
 
 # Dependencies
 
@@ -162,5 +163,58 @@ Library | Directory Location | Component | Platform
 _**libplayprint.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Linux
 _**libplayprint.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Linux
 _**libplayprint.dylib**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) | Mac OS
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+### **Build the Mastering Library and Tools**
+
+These instructions explain how to build the Digital Playprint library employed by the Magic Lantern Studio mastering tools. It also explains how to build the mastering tools.
+
+  * Qt Project: _"$MLE_HOME/DigitalPlayprint/master/qt/DPPGen/DPPGen.pro"_
+  * Qt Project: _"$MLE_HOME/DigitalPlayprint/master/qt/gentables/gentables.pro"_
+  * Qt Project: _"$MLE_HOME/DigitalPlayprint/master/qt/gengroup/gengroup.pro"_
+  * Qt Project: _"$MLE_HOME/DigitalPlayprint/master/qt/genscene/genscene.pro"_
+  * Qt Project: _"$MLE_HOME/DigitalPlayprint/master/qt/genmedia/genmedia.pro"_
+  * Qt Project: _"$MLE_HOME/DigitalPlayprint/master/qt/genmakefile/genmakefile.pro"_
+  * Qt Project: _"$MLE_HOME/DigitalPlayprint/master/qt/genppscript/genppscript.pro"_
+  * Qt Project: _"$MLE_HOME/DigitalPlayprint/master/qt/gendpp/gendpp.pro"_
+  * Qt Project: _"$MLE_HOME/DigitalPlayprint/master/qt/dumpgroup/dumpgroup.pro"_
+  * Qt Project: _"$MLE_HOME/DigitalPlayprint/master/qt/dumpscene/dumpscene.pro"_
+  * Qt Project: _"$MLE_HOME/DigitalPlayprint/master/qt/dumpmedia/dumpmedia.pro"_
+  * Qt Project: _"$MLE_HOME/DigitalPlayprint/master/qt/dumpdpp/dumpdpp.pro"_
+
+Import the above Qt projects by selecting **"File->Open File or Project..."**. This will bring up a directory dialog where you can navigate to the _.pro_ projects.
+
+In the Qt Creator *Configure Project* page, choose the **Desktop Qt 5.15.2 clang 64bit** kit and select **"Configure Project"** button.
+
+Build the project, using the **"Build->Build All Project"** pull-down menu. This will create a _build-DPPGen-Desktop_Qt_5_15_2_clang_64bit-Debug_ directory in _"$MLE_HOME/DigitalPlayprint/master/qt"_ containing the build artifacts.
+
+To install the library, change your working directory to  _build-DPPGen-Desktop_Qt_5_15_2_clang_64bit-Debug_ and type **"make install"**.
+
+The library components that are built include 
+
+Library | Directory Location | Component | Platform
+------- | ------------------ | --------- | --------
+_**libDPPGen.a**_ | _"$MLE_ROOT\lib"_ | Magic Lantern Studio Mastering Library (Debug) | Linux
+_**libDPPGend.so**_ | _"$MLE_ROOT\lib\"_ | Magic Lantern Studio Mastering Library (Debug) | Linux
+_**libDPPGend.dylib**_ | _"$MLE_ROOT\lib\"_ | Magic Lantern Studio Mastering Library (Debug) | Mac OS
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+The executable tools that are built include 
+
+Exectuable | Directory Location | Component
+---------- | ------------------ | ---------
+_**gentables.exe**_ | _"$MLE_ROOT\bin"_ | Generates the tables (source code) for the title (Debug) 
+_**gengroup.exe**_ | _"$MLE_ROOT\bin"_ | Generates the Group chunks for the DPP (Debug) 
+_**genscene.exe**_ | _"$MLE_ROOT\bin"_ | Generates the Scene chunks for the DPP (Debug) 
+_**genmedia.exe**_ | _"$MLE_ROOT\bin"_ | Generates the MediaRef chunks for the DPP (Debug) 
+_**gendppscript.exe**_ | _"$MLE_ROOT\bin"_ | Generates a TCL script for laying out the DPP (Debug) 
+_**gendpp.exe**_ | _"$MLE_ROOT\bin"_ | Generates a DPP using the TCL script (Debug) 
+_**genmakefile.exe**_ | _"$MLE_ROOT\bin"_ | Generates a Makefile for the title (Debug)
+_**dumpgroup.exe**_ | _"$MLE_ROOT\bin"_ | Dump the contents of a Group chunk (Debug) 
+_**dumpmedia.exe**_ | _"$MLE_ROOT\bin"_ | Dump the contents of a MediaRef chunk (Debug) 
+_**dumpscene.exe**_ | _"$MLE_ROOT\bin"_ | Dump the contents of a Scene chunk (Debug) 
+_**dumpdpp.exe**_ | _"$MLE_ROOT\bin"_ | Dump the contents of a Digital Playprint (Debug) 
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
