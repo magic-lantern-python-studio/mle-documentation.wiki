@@ -25,4 +25,4 @@ To use the new virtual environment, do:
 source /path/to/new/virtual/environment/bin/activate
 ````
 
-This will start up a shell using the python3 packages and modules configured in the /path/to/new/virtual/environment directory.
+This will start up a shell using the python3 packages and modules configured in the _/path/to/new/virtual/environment_ directory.
