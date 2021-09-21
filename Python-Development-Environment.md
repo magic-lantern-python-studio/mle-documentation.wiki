@@ -51,6 +51,7 @@ There are a few more packages and development tools to install to ensure that we
 ````
 sudo apt install build-essential libssl-dev libffi-dev python3-dev
 ````
+
 ### Install Virtual Environment
 
-See 
+See [Create a Virtual Environment](https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Virtual-Environment#create-a-virtual-environment) to setup a Python virtual environment.
