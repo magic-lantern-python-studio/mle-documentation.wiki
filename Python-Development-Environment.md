@@ -4,6 +4,8 @@ This page describes how to set up the Python development environment for buildin
 * [Linux Platform](#linux-platform)
   * [Resources](#resources)
   * [Install Python](#install-python)
+    * [Install pip](#install-pip)
+  * [Install Additional Packages and Tools](#install-additional-packages-and-tools)
 
 # Linux Platform
 
