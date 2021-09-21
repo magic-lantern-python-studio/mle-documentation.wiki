@@ -2,7 +2,7 @@ This page describes how to set up the Python development environment for buildin
 
 # Table of Contents
 
-# Linux Playtform
+# Linux Platform
 
 These instructions may be used to set up the Python development environment for the Linux Platform. They have been tested using the Ubuntu 18.04 LTS 64-bit operating system.
 
@@ -37,4 +37,12 @@ Python packages can be installed by typing:
 
 ````
 pip3 install package_name
+````
+
+## Install Additional Packages and Tools
+
+There are a few more packages and development tools to install to ensure that we have a robust set-up for our programming environment:
+
+````
+sudo apt install build-essential libssl-dev libffi-dev python3-dev
 ````
