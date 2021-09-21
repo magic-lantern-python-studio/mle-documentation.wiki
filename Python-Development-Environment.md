@@ -51,3 +51,6 @@ There are a few more packages and development tools to install to ensure that we
 ````
 sudo apt install build-essential libssl-dev libffi-dev python3-dev
 ````
+### Install Virtual Environment
+
+See 
