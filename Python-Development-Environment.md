@@ -1,6 +1,9 @@
 This page describes how to set up the Python development environment for building Magic Lantern Python Studio.
 
 # Table of Contents
+* [Linux Platform](#linux-platform)
+  * [Resources](#resources)
+  * [Install Python](#install-python)
 
 # Linux Platform
 
