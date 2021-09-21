@@ -6,3 +6,4 @@ This document provides hints and resources for extending the Python language.
 # Resources
 * [Extending and Embedding the Python Interpreter](https://docs.python.org/3/extending/index.html#extending-index)
 * [Python/C API Reference Manual](https://docs.python.org/3/c-api/)
+* [Install PyQt](https://pythonbasics.org/install-pyqt/)
