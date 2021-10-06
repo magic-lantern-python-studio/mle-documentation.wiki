@@ -17,6 +17,7 @@ These instructions may be used to set up the Python development environment for 
 ## Resources
 
 * [How to Install Python3](https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-programming-environment-on-ubuntu-18-04-quickstart)
+* [Python 3 - PySide2 - Setting up and using Qt Designer](https://www.badprog.com/python-3-pyside2-setting-up-and-using-qt-designer)
 
 ## Install Python
 
@@ -78,7 +79,3 @@ To use Qt for Python, you will need to install PySide2 (for Qt5 support). Do the
 ````
 pip install pyside2
 ````
-
-# Resources
-
-* [Python 3 - PySide2 - Setting up and using Qt Designer](https://www.badprog.com/python-3-pyside2-setting-up-and-using-qt-designer)
