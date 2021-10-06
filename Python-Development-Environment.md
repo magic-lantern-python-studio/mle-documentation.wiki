@@ -65,6 +65,8 @@ python3 -m venv mle-python-env
 
 ### Activate Virtual Environment
 
+To activate and use the Python3 toolchain, do the following:
+
 ````
 source ./mle-python-env/bin/activate
 ````
@@ -76,3 +78,7 @@ To use Qt for Python, you will need to install PySide2 (for Qt5 support). Do the
 ````
 pip install pyside2
 ````
+
+# Resources
+
+* [Python 3 - PySide2 - Setting up and using Qt Designer](https://www.badprog.com/python-3-pyside2-setting-up-and-using-qt-designer)
