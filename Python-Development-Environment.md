@@ -6,6 +6,9 @@ This page describes how to set up the Python development environment for buildin
   * [Install Python](#install-python)
     * [Install pip](#install-pip)
   * [Install Additional Packages and Tools](#install-additional-packages-and-tools)
+    * [Install Virtual Environment](#install-virtual-environment)
+    * [Activate Virtual Environment](#activate-virtual-environment)
+    * [Install PySide2](#install-pyside2)
 
 # Linux Platform
 
@@ -54,4 +57,22 @@ sudo apt install build-essential libssl-dev libffi-dev python3-dev
 
 ### Install Virtual Environment
 
-See [Create a Virtual Environment](https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Virtual-Environment#create-a-virtual-environment) to setup a Python virtual environment.
+See [Create a Virtual Environment](https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Virtual-Environment#create-a-virtual-environment) to setup a Python virtual environment. For example:
+
+````
+python3 -m venv mle-python-env
+````
+
+### Activate Virtual Environment
+
+````
+source ./mle-python-env/bin/activate
+````
+
+### Install PySide2
+
+To use Qt for Python, you will need to install PySide2 (for Qt5 support). Do the following after activating the virtual environment:
+
+````
+pip install pyside2
+````
