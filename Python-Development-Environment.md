@@ -10,7 +10,7 @@ This page describes how to set up the Python development environment for buildin
     * [Activate Virtual Environment](#activate-virtual-environment)
     * [Install PySide2](#install-pyside2)
 * [MacOS Platform](#macos-platform)
-  * [Install Python](#install-pthon)
+  * [Install Python](#install-python-1)
 
 # Linux Platform
 
