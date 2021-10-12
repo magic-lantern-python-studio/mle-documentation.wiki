@@ -27,6 +27,8 @@ git clone git@github.com:magic-lantern-studio/mle-core-util.git
 git clone git@github.com:magic-lantern-studio/mle-core-math.git
 git clone git@github.com:magic-lantern-studio/mle-core-dwp.git
 git clone git@github.com:magic-lantern-studio/mle-core-dpp.git
+git clone git@github.com:magic-lantern-studio/mle-core-parts.git
+git clone git@github.com:magic-lantern-studio/mle-core-atk.git
 ````
 * * *
 
