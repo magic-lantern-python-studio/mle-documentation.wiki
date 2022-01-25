@@ -11,6 +11,7 @@ This page describes how to set up the Python development environment for buildin
     * [Install PySide2](#install-pyside2)
 * [MacOS Platform](#macos-platform)
   * [Install Python](#install-python-1)
+* [Windows Platform](#windows-platform)
 
 # Linux Platform
 
@@ -89,3 +90,7 @@ These instructions may be used to set up the Python development environment for 
 ## Install Python
 
 Use [Installing Python 3 on Mac OS X](https://python-docs.readthedocs.io/en/latest/starting/install3/osx.html) instructions for installing Python 3.
+
+# Windows Platform
+
+These instructions may be used to set up the Python development environment for the Windows Platform.
