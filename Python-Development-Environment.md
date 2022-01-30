@@ -94,3 +94,7 @@ Use [Installing Python 3 on Mac OS X](https://python-docs.readthedocs.io/en/late
 # Windows Platform
 
 These instructions may be used to set up the Python development environment for the Windows Platform.
+
+## Install Python
+
+Version 3.7.7 of Python can be downloaded from [here](https://www.python.org/downloads/release/python-377)
