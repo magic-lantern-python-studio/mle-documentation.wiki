@@ -4,3 +4,11 @@ This page provides information on how to use the Requests library to make HTTP R
 
 * [Real Python Article](https://realpython.com/python-requests/)
 * [Read the Docs](https://requests.readthedocs.io/en/latest/)
+
+# Install Requests
+
+To install the Python Requests library, use
+
+<---
+pip install requests
+--->
