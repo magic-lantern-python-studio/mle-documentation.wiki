@@ -9,6 +9,4 @@ This page provides information on how to use the Requests library to make HTTP R
 
 To install the Python Requests library, use
 
-<---
-pip install requests
---->
+`pip install requests`
