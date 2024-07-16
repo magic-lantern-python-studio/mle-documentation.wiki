@@ -97,6 +97,6 @@ These instructions may be used to set up the Python development environment for 
 
 ## Install Python
 
-Version 3.7.7 of Python can be downloaded from [here](https://www.python.org/downloads/release/python-377).
+Version 3.10.14 of Python can be downloaded from [here](https://www.python.org/downloads/release/python-31014/).
 
 Add the _**PYTHON_HOME**_ environment variable using the location where you installed the program (e.g. C:\Users\msm\AppData\Local\Programs\Python\Python37-32).
