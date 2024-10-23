@@ -9,6 +9,7 @@ This page describes how to set up the Python development environment for buildin
     * [Install Virtual Environment](#install-virtual-environment)
     * [Activate Virtual Environment](#activate-virtual-environment)
     * [Install PySide2](#install-pyside2)
+  * [Linux Troubleshooting](#linux-troubleshooting)
 * [MacOS Platform](#macos-platform)
   * [Install Python](#install-python-1)
 * [Windows Platform](#windows-platform)
@@ -82,6 +83,10 @@ To use Qt for Python, you will need to install PySide2 (for Qt5 support). Do the
 ````
 pip install pyside2
 ````
+
+## Linux Troubleshooting
+
+If your build is having troubles finding _Python.h_, make sure that you have installed the **autoconf-archive** package (see https://www.gnu.org/software/autoconf-archive). This package installs additional **AX_** macros utilized by the Python configure.ac configuration in Magic Lantern Studio.
 
 # MacOS Platform
 
