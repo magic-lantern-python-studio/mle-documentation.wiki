@@ -86,7 +86,17 @@ pip install pyside2
 
 ## Linux Troubleshooting
 
+##  Python.h Header Not Found
+
 If your build is having troubles finding _Python.h_, make sure that you have installed the **autoconf-archive** package (see https://www.gnu.org/software/autoconf-archive). This package installs additional **AX_** macros utilized by the Python configure.ac configuration in Magic Lantern Studio.
+
+## distutils no found
+
+Python v3.12 and later no longer installs _distutils_. Use _pip_ to install the package _setuptools_:
+
+````
+pip install setuptools
+````
 
 # MacOS Platform
 
