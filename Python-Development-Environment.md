@@ -12,6 +12,7 @@ This page describes how to set up the Python development environment for buildin
   * [Linux Troubleshooting](#linux-troubleshooting)
 * [MacOS Platform](#macos-platform)
   * [Install Python](#install-python-1)
+  * [MacOS Troubleshooting](#macos-troubleshooting)
 * [Windows Platform](#windows-platform)
 
 # Linux Platform
@@ -105,6 +106,16 @@ These instructions may be used to set up the Python development environment for 
 ## Install Python
 
 Use [Installing Python 3 on Mac OS X](https://python-docs.readthedocs.io/en/latest/starting/install3/osx.html) instructions for installing Python 3.
+
+## MacOS Troubleshooting
+
+### distutils Not Found
+
+Python v3.12 and later no longer installs _distutils_. Use _pip_ to install the package _setuptools_ to workaround this issue:
+
+````
+brew install python-setuptools
+````
 
 # Windows Platform
 
