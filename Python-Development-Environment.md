@@ -14,6 +14,8 @@ This page describes how to set up the Python development environment for buildin
   * [Install Python](#install-python-1)
   * [MacOS Troubleshooting](#macos-troubleshooting)
 * [Windows Platform](#windows-platform)
+  * [Install Python](#install-python-2)
+  * [Python Debug Support](#python-debug-support)
 
 # Linux Platform
 
@@ -126,3 +128,7 @@ These instructions may be used to set up the Python development environment for 
 Version 3.10.11 of Python can be downloaded from [here](https://www.python.org/downloads/release/python-31011/). Use this installer executable to install python.
 
 Add the _**PYTHON_HOME**_ environment variable using the location where you installed the program (e.g. C:\Users\msm\AppData\Local\Programs\Python\Python310).
+
+### Python Debug Support
+
+The debug library is not installed by default with the standard Python installer. It requires manual selection during the installation process.
